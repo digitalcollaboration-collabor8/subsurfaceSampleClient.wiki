@@ -3,9 +3,21 @@
 
 ## Help on options for client
 
-Run the command **python3 -m subsurfaceCollabor8 drilling --help** to display possible driling options for the sample client
+Run the command **python3 -m subsurfaceCollabor8 drilling --help** to display possible drilling options for the sample client
 
-Run the command **python3 -m subsurfaceCollabor8 production --help** to display possible driling options for the sample client
+Run the command **python3 -m subsurfaceCollabor8 production --help** to display possible drilling options for the sample client
+
+Run the command **python3 -m subsurfaceCollabor8 publish --help** to display possible publish options for the sample client
+
+### Publish a report file
+
+This example demonstrates how to publish daily drilling report from the command line. The client is capable of publishing all report types
+
+1. Make sure the client is installed with python3 and any needed libraries as described above
+2. Make sure that you have configured the required Azure environment variables as described above
+3. Example to publish a drilling report run the command
+   1. **python3 -m subsurfaceCollabor8 publish --log="./log.txt" --reporttype="DDR-GOV" --reportfile="./ddrml-report.xml"
+
 
 ### Downlod drilling data activities to Excel
 
