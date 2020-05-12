@@ -31,6 +31,8 @@ This example demonstrates how to query for drilling activity data for a given we
    1. **python3 -m subsurfaceCollabor8 drilling --datatype="status_info" --format="excel" --start="2020-01-20" --end="2020-03-26" --wellbore="34/4-M-4 H" --log="./log.txt" --output="./excel_data/activities.xlsx"**
 5. Example to download drilling lithologies for wellbore "34/4-M-4 H" in period 2020-01-21 to 2020-03-26 run the command
    1. **python3 -m subsurfaceCollabor8 drilling --datatype="lithology" --format="excel" --start="2020-01-20" --end="2020-03-26" --wellbore="34/4-M-4 H" --log="./log.txt" --output="./excel_data/activities.xlsx"**
+6. Example to download drilling lithologies for wellbore "34/4-M-4 H" using rolldays function which will roll the date range automatically based on set days e.g. rolldays=5 will take current date minus 5 days
+   1. **python3 -m subsurfaceCollabor8 drilling --datatype="lithology" --format="excel" --rolldays=5 --wellbore="34/4-M-4 H" --log="./log.txt" --output="./excel_data/activities.xlsx"**
 
 ### Download production volumes to Excel
 
@@ -42,3 +44,5 @@ This example how to query for produced volumes for a given asset. The datamodel 
    1. **python3 -m subsurfaceCollabor8 production --datatype="Production" --format="excel" --start="2020-01-20" --end="2020-03-26" --asset="GINA KROG" --log="./log.txt" --output="./excel_data/gina_krog_produced_volumes.xlsx"**
 4. 3. Example to download injected volumes for asset "GINA KROG" in period 2020-01-21 to 2020-03-26 run the command
    1. **python3 -m subsurfaceCollabor8 production --datatype="Injection" --format="excel" --start="2020-01-20" --end="2020-03-26" --asset="GINA KROG" --log="./log.txt" --output="./excel_data/gina_krog_injected_volumes.xlsx"**
+5. Example to download produced volumes for asset "GINA KROG" in using rolldays function run the command
+   1. **python3 -m subsurfaceCollabor8 production --datatype="Production" --format="excel" --rolldays=5 --asset="GINA KROG" --log="./log.txt" --output="./excel_data/gina_krog_produced_volumes.xlsx"**
