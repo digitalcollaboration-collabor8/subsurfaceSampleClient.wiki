@@ -46,3 +46,12 @@ This example how to query for produced volumes for a given asset. The datamodel 
    1. **python3 -m subsurfaceCollabor8 production --datatype="Injection" --format="excel" --start="2020-01-20" --end="2020-03-26" --asset="GINA KROG" --log="./log.txt" --output="./excel_data/gina_krog_injected_volumes.xlsx"**
 5. Example to download produced volumes for asset "GINA KROG" in using rolldays function run the command
    1. **python3 -m subsurfaceCollabor8 production --datatype="Production" --format="excel" --rolldays=5 --asset="GINA KROG" --log="./log.txt" --output="./excel_data/gina_krog_produced_volumes.xlsx"**
+
+### Download production volumes to xml
+
+This example how to query for produced volumes for a given asset. The datamodel used in Collabor8 exposes this under the production object and in order to query the system one needs to know if one wants to query for production, injection, consumption and so on up-front (one can though combine all of these into one query if running directly against the GraphQL endpoint on the Collabor8 platform).
+
+1. Make sure the client is installed with python3 and any needed libraries as described above
+2. Make sure that you have configured the required Azure environment variables as described above
+3. Example to download produced volumes for asset "GINA KROG" in period 2020-01-21 to 2020-03-26 run the command
+   1. **python3 -m subsurfaceCollabor8 production --datatype="Production" --format="xml" --start="2020-01-20" --end="2020-03-26" --asset="GINA KROG" --log="./log.txt" --output="./xml_data/gina_krog_produced_volumes.xml"**
