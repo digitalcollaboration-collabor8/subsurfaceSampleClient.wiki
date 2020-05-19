@@ -31,6 +31,7 @@ In order to use this library you will need to have a machine to machine account 
 * requests>=2.23.0
 * openpyxl>=3.0.0
 * click>=7.1.1
+* xmltodict >= 0.12.0
 
 ### Installing locally
 
