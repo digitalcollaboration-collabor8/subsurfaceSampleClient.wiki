@@ -48,6 +48,10 @@ This example how to query for produced volumes for a given asset. The datamodel 
    1. **python3 -m subsurfaceCollabor8 production --datatype="Production" --format="excel" --rolldays=5 --asset="GINA KROG" --log="./log.txt" --output="./excel_data/gina_krog_produced_volumes.xlsx"**
 6. Example to download only data for a specific product for the field
 **python3 -m subsurfaceCollabor8 production --datatype="Production" --format="excel" --start="2020-01-20" --end="2020-03-26" --asset="GINA KROG" --log="./log.txt" --output="./excel_data/gina_krog_produced_volumes.xlsx"** --product="oil"
+7. Example to download only data reported as part of a monthly governmental report
+**python3 -m subsurfaceCollabor8 production --datatype="Production" --format="excel" --start="2020-01-20" --end="2020-03-26" --asset="GINA KROG" --log="./log.txt" --output="./excel_data/gina_krog_produced_volumes.xlsx"** --reporttype="MPRML-GOV"
+8. Example to download only data reported as part of a daily production report
+**python3 -m subsurfaceCollabor8 production --datatype="Production" --format="excel" --start="2020-01-20" --end="2020-03-26" --asset="GINA KROG" --log="./log.txt" --output="./excel_data/gina_krog_produced_volumes.xlsx"** --reporttype="DPR"
 
 ### Download production volumes to xml
 
