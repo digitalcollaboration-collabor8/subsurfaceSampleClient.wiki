@@ -47,11 +47,13 @@ This example how to query for produced volumes for a given asset. The datamodel 
 5. Example to download produced volumes for asset "GINA KROG" in using rolldays function run the command
    1. **python3 -m subsurfaceCollabor8 production --datatype="Production" --format="excel" --rolldays=5 --asset="GINA KROG" --log="./log.txt" --output="./excel_data/gina_krog_produced_volumes.xlsx"**
 6. Example to download only data for a specific product for the field
-**python3 -m subsurfaceCollabor8 production --datatype="Production" --format="excel" --start="2020-01-20" --end="2020-03-26" --asset="GINA KROG" --log="./log.txt" --output="./excel_data/gina_krog_produced_volumes.xlsx"** --product="oil"
+**python3 -m subsurfaceCollabor8 production --datatype="Production" --format="excel" --start="2020-01-20" --end="2020-03-26" --asset="GINA KROG" --log="./log.txt" --output="./excel_data/gina_krog_produced_volumes.xlsx" --product="oil"**
 7. Example to download only data reported as part of a monthly governmental report
-**python3 -m subsurfaceCollabor8 production --datatype="Production" --format="excel" --start="2020-01-20" --end="2020-03-26" --asset="GINA KROG" --log="./log.txt" --output="./excel_data/gina_krog_produced_volumes.xlsx"** --reporttype="MPRML-GOV"
+**python3 -m subsurfaceCollabor8 production --datatype="Production" --format="excel" --start="2020-01-20" --end="2020-03-26" --asset="GINA KROG" --log="./log.txt" --output="./excel_data/gina_krog_produced_volumes.xlsx" --reporttype="MPRML-GOV"**
 8. Example to download only data reported as part of a daily production report
-**python3 -m subsurfaceCollabor8 production --datatype="Production" --format="excel" --start="2020-01-20" --end="2020-03-26" --asset="GINA KROG" --log="./log.txt" --output="./excel_data/gina_krog_produced_volumes.xlsx"** --reporttype="DPR"
+**python3 -m subsurfaceCollabor8 production --datatype="Production" --format="excel" --start="2020-01-20" --end="2020-03-26" --asset="GINA KROG" --log="./log.txt" --output="./excel_data/gina_krog_produced_volumes.xlsx" --reporttype="DPR"**
+9. Example to download only data repored as part of a daily production report with an additional filter filtering on that the data period should be "day"
+**python3 -m subsurfaceCollabor8 production --datatype="Production" --format="excel" --start="2020-01-20" --end="2020-03-26" --asset="GINA KROG" --log="./log.txt" --output="./excel_data/gina_krog_produced_volumes.xlsx" --product="oil" --debug --filter="data_periods:["\""day"\""]"**
 
 ### Download production volumes to xml
 

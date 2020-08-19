@@ -52,5 +52,10 @@ You can also run the package directly without installing it using the standard p
 **pyhton3 -m subsurfaceCollabor8 --help** which displays the help message
 
 
+### Running unittests
+
+
+
+
 
 
